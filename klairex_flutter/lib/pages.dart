@@ -88,7 +88,7 @@ class BlueLifePage extends StatelessWidget {
         for (final f in faqs) ExpansionTile(title: Text(f.$1, style: const TextStyle(fontWeight: FontWeight.w600)), childrenPadding: const EdgeInsets.all(16), expandedAlignment: Alignment.centerLeft, children: [Text(f.$2)])])),
       Sec(dark: true, color: navy, Column(children: [Text('Availability', style: h2(c)), const SizedBox(height: 12),
         // Download button appears only when storeUrl is set in data.dart; no fake links.
-        const Text('BlueLife is currently in development. The download link will appear here once it is available.', style: TextStyle(color: Colors.white70), textAlign: TextAlign.center)])),
+        const Text('Blue Life is available to download for Android from the Blue Life website.', style: TextStyle(color: Colors.white70), textAlign: TextAlign.center)])),
     ]);
   }
 }

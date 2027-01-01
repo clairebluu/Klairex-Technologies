@@ -77013,7 +77013,7 @@ A.we.prototype={
 M(a){return A.kH(new A.He(B.j,0,new A.cj(A.nx(18),B.Ca),new A.cG(B.FJ,this.c,null),null),null,this.d)}}
 A.Lh.prototype={
 M(a){var s,r=null,q=t.p
-q=A.c([A.M4(A.c([B.H0,B.QV,new A.IM(1,B.p_,A.bw("Blue Life",r,r,r,B.Ud,r,r),r),new A.Hi(A.bw("In development",r,r,r,r,r,r),B.y,B.En,r)],q),B.an,B.Z),B.mA,A.bw(u.p,r,r,r,B.AU,r,r),B.mA],q)
+q=A.c([A.M4(A.c([B.H0,B.QV,new A.IM(1,B.p_,A.bw("Blue Life",r,r,r,B.Ud,r,r),r),new A.Hi(A.bw("Available for Android",r,r,r,r,r,r),B.y,B.En,r)],q),B.an,B.Z),B.mA,A.bw(u.p,r,r,r,B.AU,r,r),B.mA],q)
 s=A.ip(B.lt,0,A.vp(6,"count",t.S),t.N)
 B.c.V(q,new A.a9(s,new A.a95(),s.$ti.i("a9<aA.E,e>")))
 q.push(B.Ao)

@@ -21,7 +21,7 @@ const products = [
   Product(
     'BlueLife', 'Build better days. Create a better life.',
     'BlueLife is an all-in-one wellness and productivity application designed to help people build better habits, organize their daily activities, track their progress, and create a more balanced lifestyle.',
-    'In development', '/products/bluelife',
+    'Available for Android', '/products/bluelife',
     ['Habit tracking', 'Daily tasks and planning', 'Positive affirmations', 'Goals and progress tracking', 'Mood tracking', 'Journal and gratitude', 'Notifications and reminders', 'Personal profile and settings'],
     storeUrl: '', // paste the Google Play link here when BlueLife is published
   ),
