@@ -1,0 +1,15 @@
+name: klairex_website
+description: Klairex Technologies Ltd. corporate website
+publish_to: none
+version: 1.0.0
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_web_plugins:
+    sdk: flutter
+  http: ^1.2.0
+  material_ui: any
+flutter:
+  uses-material-design: true
